@@ -1,0 +1,86 @@
+services:
+  qdrant:
+    image: qdrant/qdrant:v1.12.4
+    container_name: gfta_qdrant
+    restart: unless-stopped
+    ports: ["6333:6333", "6334:6334"]
+    volumes:
+      - ./volumes/qdrant/storage:/qdrant/storage
+      - ./volumes/qdrant/snapshots:/qdrant/snapshots
+      - ./volumes/qdrant/config:/qdrant/config
+    environment:
+      QDRANT__STORAGE__ON_DISK_PAYLOAD: "true"
+      QDRANT__TELEMETRY_DISABLED: "true"
+    healthcheck:
+      test: ["CMD-SHELL", "bash -c '</dev/tcp/localhost/6333' || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+    ulimits:
+      nofile: {soft: 65535, hard: 65535}
+
+  dots_mocr:
+    image: vllm/vllm-openai:v0.11.0
+    container_name: gfta_dots_mocr
+    restart: unless-stopped
+    ports: ["8000:8000"]
+    volumes:
+      - ./volumes/hf_cache:/root/.cache/huggingface
+      - ./volumes/vllm_cache:/root/.cache/vllm
+    environment:
+      HF_TOKEN: ${HF_TOKEN:-}
+      HUGGING_FACE_HUB_TOKEN: ${HF_TOKEN:-}
+    ipc: host
+    shm_size: "16gb"
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    command: >
+      --model rednote-hilab/dots.mocr
+      --served-model-name dots.mocr
+      --trust-remote-code
+      --tensor-parallel-size 1
+      --gpu-memory-utilization 0.90
+      --max-model-len 24576
+      --chat-template-content-format string
+      --host 0.0.0.0 --port 8000
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS http://localhost:8000/health || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 10
+      start_period: 240s
+
+  dashboard:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: gfta-dashboard:latest
+    container_name: gfta_dashboard
+    restart: unless-stopped
+    ports: ["8050:8050"]
+    env_file: [.env]          # Cohere + Langfuse keys (project convention)
+    environment:
+      QDRANT_HOST: qdrant     # reach Qdrant by its compose service name
+      QDRANT_PORT: "6333"
+    volumes:
+      - ./data:/app/data:ro   # fault graphs, OCR pages/images (PDF grounding)
+      - ./eval:/app/eval:ro   # eval metrics for the Overview page
+    depends_on:
+      qdrant:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "python -c \"import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://localhost:8050/api/health').status==200 else 1)\" || exit 1"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+
+networks:
+  default:
+    name: gfta_net

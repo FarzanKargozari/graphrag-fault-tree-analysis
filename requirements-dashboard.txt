@@ -1,0 +1,16 @@
+# Runtime-only dependencies for the Phase 7 dashboard Docker image.
+#
+# Deliberately a slim subset of pyproject.toml: the dashboard's import chain
+# does NOT touch torch / transformers / opencv / pymupdf / instructor / accelerate
+# (those are OCR/extraction-only). The Dockerfile runs an import smoke test at
+# build time, so if anything here is missing the build fails loudly.
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+python-multipart>=0.0.9
+pydantic>=2.8.0
+python-dotenv>=1.0.1
+qdrant-client>=1.12.0
+cohere>=5.11.0
+langgraph>=0.2.40
+langchain-core>=0.3.0
+plotly>=5.24.0

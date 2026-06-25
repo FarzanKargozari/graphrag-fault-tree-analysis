@@ -1,0 +1,327 @@
+{
+  "nodes": [
+    {
+      "node_id": "orion_root",
+      "title": "ORION OR-1016",
+      "description": "Top-level system node for the ORION OR-1016.",
+      "node_type": "root",
+      "is_matchable": false,
+      "depth": 0,
+      "parent_id": null,
+      "children_ids": [
+        "orion_ram_does_not_return_to_top",
+        "orion_hydraulic_overheat_shutdown"
+      ],
+      "solution_ids": [],
+      "related_ids": [],
+      "symptoms": [],
+      "context_path": [
+        "ORION"
+      ],
+      "keywords": [
+        "orion",
+        "hydraulic"
+      ],
+      "source_document_id": "orion_press_operator_manual",
+      "machine_context": {
+        "vendor": "ORION",
+        "machine": "OR-1016",
+        "subsystem": "hydraulic"
+      },
+      "severity": "info",
+      "confidence": 1.0,
+      "prior_probability": 0.5,
+      "evidence": []
+    },
+    {
+      "node_id": "orion_ram_does_not_return_to_top",
+      "title": "Ram does not return to top",
+      "description": "ram does not return to top observed on the ORION OR-1016.",
+      "node_type": "problem",
+      "is_matchable": true,
+      "depth": 1,
+      "parent_id": "orion_root",
+      "children_ids": [
+        "orion_directional_valve_stuck",
+        "orion_return_line_restriction"
+      ],
+      "solution_ids": [],
+      "related_ids": [],
+      "symptoms": [
+        "ram does not return to top"
+      ],
+      "context_path": [
+        "ORION",
+        "ram does not return to top"
+      ],
+      "keywords": [
+        "ram",
+        "does",
+        "not",
+        "return",
+        "to",
+        "top"
+      ],
+      "source_document_id": "orion_press_operator_manual",
+      "machine_context": {
+        "vendor": "ORION",
+        "machine": "OR-1016",
+        "subsystem": "hydraulic"
+      },
+      "severity": "high",
+      "confidence": 0.85,
+      "prior_probability": 0.6,
+      "evidence": [
+        {
+          "source_document_id": "orion_press_operator_manual",
+          "page": 12,
+          "section": "Troubleshooting",
+          "text_snippet": "Synthetic evidence snippet for ram does not return to top."
+        }
+      ]
+    },
+    {
+      "node_id": "orion_directional_valve_stuck",
+      "title": "Directional valve stuck",
+      "description": "Probable cause: directional valve stuck.",
+      "node_type": "sub_problem",
+      "is_matchable": true,
+      "depth": 2,
+      "parent_id": "orion_ram_does_not_return_to_top",
+      "children_ids": [],
+      "solution_ids": [
+        "orion_clean_or_replace_the_directional_control_valve"
+      ],
+      "related_ids": [],
+      "symptoms": [
+        "directional valve stuck"
+      ],
+      "context_path": [
+        "ORION",
+        "ram does not return to top",
+        "directional valve stuck"
+      ],
+      "keywords": [
+        "directional",
+        "valve",
+        "stuck"
+      ],
+      "source_document_id": "orion_press_operator_manual",
+      "machine_context": {
+        "vendor": "ORION",
+        "machine": "OR-1016",
+        "subsystem": "hydraulic"
+      },
+      "severity": "medium",
+      "confidence": 0.8,
+      "prior_probability": 0.5,
+      "evidence": []
+    },
+    {
+      "node_id": "orion_clean_or_replace_the_directional_control_valve",
+      "title": "Clean or replace the directional control valve",
+      "description": "clean or replace the directional control valve",
+      "node_type": "solution_leaf",
+      "is_matchable": false,
+      "depth": 3,
+      "parent_id": "orion_directional_valve_stuck",
+      "children_ids": [],
+      "solution_ids": [],
+      "related_ids": [],
+      "symptoms": [],
+      "context_path": [],
+      "keywords": [
+        "clean",
+        "or",
+        "replace",
+        "the"
+      ],
+      "source_document_id": "orion_press_operator_manual",
+      "machine_context": {
+        "vendor": "ORION",
+        "machine": "OR-1016",
+        "subsystem": "hydraulic"
+      },
+      "severity": "low",
+      "confidence": 0.9,
+      "prior_probability": 0.5,
+      "evidence": []
+    },
+    {
+      "node_id": "orion_return_line_restriction",
+      "title": "Return line restriction",
+      "description": "Probable cause: return line restriction.",
+      "node_type": "sub_problem",
+      "is_matchable": true,
+      "depth": 2,
+      "parent_id": "orion_ram_does_not_return_to_top",
+      "children_ids": [],
+      "solution_ids": [
+        "orion_inspect_and_clear_the_return_line"
+      ],
+      "related_ids": [],
+      "symptoms": [
+        "return line restriction"
+      ],
+      "context_path": [
+        "ORION",
+        "ram does not return to top",
+        "return line restriction"
+      ],
+      "keywords": [
+        "return",
+        "line",
+        "restriction"
+      ],
+      "source_document_id": "orion_press_operator_manual",
+      "machine_context": {
+        "vendor": "ORION",
+        "machine": "OR-1016",
+        "subsystem": "hydraulic"
+      },
+      "severity": "medium",
+      "confidence": 0.8,
+      "prior_probability": 0.5,
+      "evidence": []
+    },
+    {
+      "node_id": "orion_inspect_and_clear_the_return_line",
+      "title": "Inspect and clear the return line",
+      "description": "inspect and clear the return line",
+      "node_type": "solution_leaf",
+      "is_matchable": false,
+      "depth": 3,
+      "parent_id": "orion_return_line_restriction",
+      "children_ids": [],
+      "solution_ids": [],
+      "related_ids": [],
+      "symptoms": [],
+      "context_path": [],
+      "keywords": [
+        "inspect",
+        "and",
+        "clear",
+        "the"
+      ],
+      "source_document_id": "orion_press_operator_manual",
+      "machine_context": {
+        "vendor": "ORION",
+        "machine": "OR-1016",
+        "subsystem": "hydraulic"
+      },
+      "severity": "low",
+      "confidence": 0.9,
+      "prior_probability": 0.5,
+      "evidence": []
+    },
+    {
+      "node_id": "orion_hydraulic_overheat_shutdown",
+      "title": "Hydraulic overheat shutdown",
+      "description": "hydraulic overheat shutdown observed on the ORION OR-1016.",
+      "node_type": "problem",
+      "is_matchable": true,
+      "depth": 1,
+      "parent_id": "orion_root",
+      "children_ids": [
+        "orion_cooler_fouling"
+      ],
+      "solution_ids": [],
+      "related_ids": [],
+      "symptoms": [
+        "hydraulic overheat shutdown"
+      ],
+      "context_path": [
+        "ORION",
+        "hydraulic overheat shutdown"
+      ],
+      "keywords": [
+        "hydraulic",
+        "overheat",
+        "shutdown"
+      ],
+      "source_document_id": "orion_press_operator_manual",
+      "machine_context": {
+        "vendor": "ORION",
+        "machine": "OR-1016",
+        "subsystem": "hydraulic"
+      },
+      "severity": "high",
+      "confidence": 0.85,
+      "prior_probability": 0.6,
+      "evidence": [
+        {
+          "source_document_id": "orion_press_operator_manual",
+          "page": 12,
+          "section": "Troubleshooting",
+          "text_snippet": "Synthetic evidence snippet for hydraulic overheat shutdown."
+        }
+      ]
+    },
+    {
+      "node_id": "orion_cooler_fouling",
+      "title": "Cooler fouling",
+      "description": "Probable cause: cooler fouling.",
+      "node_type": "sub_problem",
+      "is_matchable": true,
+      "depth": 2,
+      "parent_id": "orion_hydraulic_overheat_shutdown",
+      "children_ids": [],
+      "solution_ids": [
+        "orion_flush_the_hydraulic_oil_cooler"
+      ],
+      "related_ids": [],
+      "symptoms": [
+        "cooler fouling"
+      ],
+      "context_path": [
+        "ORION",
+        "hydraulic overheat shutdown",
+        "cooler fouling"
+      ],
+      "keywords": [
+        "cooler",
+        "fouling"
+      ],
+      "source_document_id": "orion_press_operator_manual",
+      "machine_context": {
+        "vendor": "ORION",
+        "machine": "OR-1016",
+        "subsystem": "hydraulic"
+      },
+      "severity": "medium",
+      "confidence": 0.8,
+      "prior_probability": 0.5,
+      "evidence": []
+    },
+    {
+      "node_id": "orion_flush_the_hydraulic_oil_cooler",
+      "title": "Flush the hydraulic oil cooler",
+      "description": "flush the hydraulic oil cooler",
+      "node_type": "solution_leaf",
+      "is_matchable": false,
+      "depth": 3,
+      "parent_id": "orion_cooler_fouling",
+      "children_ids": [],
+      "solution_ids": [],
+      "related_ids": [],
+      "symptoms": [],
+      "context_path": [],
+      "keywords": [
+        "flush",
+        "the",
+        "hydraulic",
+        "oil"
+      ],
+      "source_document_id": "orion_press_operator_manual",
+      "machine_context": {
+        "vendor": "ORION",
+        "machine": "OR-1016",
+        "subsystem": "hydraulic"
+      },
+      "severity": "low",
+      "confidence": 0.9,
+      "prior_probability": 0.5,
+      "evidence": []
+    }
+  ]
+}

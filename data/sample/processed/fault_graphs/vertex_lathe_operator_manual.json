@@ -1,0 +1,327 @@
+{
+  "nodes": [
+    {
+      "node_id": "vertex_root",
+      "title": "VERTEX VX-520",
+      "description": "Top-level system node for the VERTEX VX-520.",
+      "node_type": "root",
+      "is_matchable": false,
+      "depth": 0,
+      "parent_id": null,
+      "children_ids": [
+        "vertex_coolant_pressure_drop_during_cycle",
+        "vertex_chuck_fails_to_clamp"
+      ],
+      "solution_ids": [],
+      "related_ids": [],
+      "symptoms": [],
+      "context_path": [
+        "VERTEX"
+      ],
+      "keywords": [
+        "vertex",
+        "coolant"
+      ],
+      "source_document_id": "vertex_lathe_operator_manual",
+      "machine_context": {
+        "vendor": "VERTEX",
+        "machine": "VX-520",
+        "subsystem": "coolant"
+      },
+      "severity": "info",
+      "confidence": 1.0,
+      "prior_probability": 0.5,
+      "evidence": []
+    },
+    {
+      "node_id": "vertex_coolant_pressure_drop_during_cycle",
+      "title": "Coolant pressure drop during cycle",
+      "description": "coolant pressure drop during cycle observed on the VERTEX VX-520.",
+      "node_type": "problem",
+      "is_matchable": true,
+      "depth": 1,
+      "parent_id": "vertex_root",
+      "children_ids": [
+        "vertex_clogged_coolant_filter",
+        "vertex_pump_cavitation"
+      ],
+      "solution_ids": [],
+      "related_ids": [],
+      "symptoms": [
+        "coolant pressure drop during cycle"
+      ],
+      "context_path": [
+        "VERTEX",
+        "coolant pressure drop during cycle"
+      ],
+      "keywords": [
+        "coolant",
+        "pressure",
+        "drop",
+        "during",
+        "cycle"
+      ],
+      "source_document_id": "vertex_lathe_operator_manual",
+      "machine_context": {
+        "vendor": "VERTEX",
+        "machine": "VX-520",
+        "subsystem": "coolant"
+      },
+      "severity": "high",
+      "confidence": 0.85,
+      "prior_probability": 0.6,
+      "evidence": [
+        {
+          "source_document_id": "vertex_lathe_operator_manual",
+          "page": 12,
+          "section": "Troubleshooting",
+          "text_snippet": "Synthetic evidence snippet for coolant pressure drop during cycle."
+        }
+      ]
+    },
+    {
+      "node_id": "vertex_clogged_coolant_filter",
+      "title": "Clogged coolant filter",
+      "description": "Probable cause: clogged coolant filter.",
+      "node_type": "sub_problem",
+      "is_matchable": true,
+      "depth": 2,
+      "parent_id": "vertex_coolant_pressure_drop_during_cycle",
+      "children_ids": [],
+      "solution_ids": [
+        "vertex_clean_or_replace_the_coolant_filter"
+      ],
+      "related_ids": [],
+      "symptoms": [
+        "clogged coolant filter"
+      ],
+      "context_path": [
+        "VERTEX",
+        "coolant pressure drop during cycle",
+        "clogged coolant filter"
+      ],
+      "keywords": [
+        "clogged",
+        "coolant",
+        "filter"
+      ],
+      "source_document_id": "vertex_lathe_operator_manual",
+      "machine_context": {
+        "vendor": "VERTEX",
+        "machine": "VX-520",
+        "subsystem": "coolant"
+      },
+      "severity": "medium",
+      "confidence": 0.8,
+      "prior_probability": 0.5,
+      "evidence": []
+    },
+    {
+      "node_id": "vertex_clean_or_replace_the_coolant_filter",
+      "title": "Clean or replace the coolant filter",
+      "description": "clean or replace the coolant filter",
+      "node_type": "solution_leaf",
+      "is_matchable": false,
+      "depth": 3,
+      "parent_id": "vertex_clogged_coolant_filter",
+      "children_ids": [],
+      "solution_ids": [],
+      "related_ids": [],
+      "symptoms": [],
+      "context_path": [],
+      "keywords": [
+        "clean",
+        "or",
+        "replace",
+        "the"
+      ],
+      "source_document_id": "vertex_lathe_operator_manual",
+      "machine_context": {
+        "vendor": "VERTEX",
+        "machine": "VX-520",
+        "subsystem": "coolant"
+      },
+      "severity": "low",
+      "confidence": 0.9,
+      "prior_probability": 0.5,
+      "evidence": []
+    },
+    {
+      "node_id": "vertex_pump_cavitation",
+      "title": "Pump cavitation",
+      "description": "Probable cause: pump cavitation.",
+      "node_type": "sub_problem",
+      "is_matchable": true,
+      "depth": 2,
+      "parent_id": "vertex_coolant_pressure_drop_during_cycle",
+      "children_ids": [],
+      "solution_ids": [
+        "vertex_check_coolant_level_and_prime_the_pump"
+      ],
+      "related_ids": [],
+      "symptoms": [
+        "pump cavitation"
+      ],
+      "context_path": [
+        "VERTEX",
+        "coolant pressure drop during cycle",
+        "pump cavitation"
+      ],
+      "keywords": [
+        "pump",
+        "cavitation"
+      ],
+      "source_document_id": "vertex_lathe_operator_manual",
+      "machine_context": {
+        "vendor": "VERTEX",
+        "machine": "VX-520",
+        "subsystem": "coolant"
+      },
+      "severity": "medium",
+      "confidence": 0.8,
+      "prior_probability": 0.5,
+      "evidence": []
+    },
+    {
+      "node_id": "vertex_check_coolant_level_and_prime_the_pump",
+      "title": "Check coolant level and prime the pump",
+      "description": "check coolant level and prime the pump",
+      "node_type": "solution_leaf",
+      "is_matchable": false,
+      "depth": 3,
+      "parent_id": "vertex_pump_cavitation",
+      "children_ids": [],
+      "solution_ids": [],
+      "related_ids": [],
+      "symptoms": [],
+      "context_path": [],
+      "keywords": [
+        "check",
+        "coolant",
+        "level",
+        "and"
+      ],
+      "source_document_id": "vertex_lathe_operator_manual",
+      "machine_context": {
+        "vendor": "VERTEX",
+        "machine": "VX-520",
+        "subsystem": "coolant"
+      },
+      "severity": "low",
+      "confidence": 0.9,
+      "prior_probability": 0.5,
+      "evidence": []
+    },
+    {
+      "node_id": "vertex_chuck_fails_to_clamp",
+      "title": "Chuck fails to clamp",
+      "description": "chuck fails to clamp observed on the VERTEX VX-520.",
+      "node_type": "problem",
+      "is_matchable": true,
+      "depth": 1,
+      "parent_id": "vertex_root",
+      "children_ids": [
+        "vertex_hydraulic_pressure_low"
+      ],
+      "solution_ids": [],
+      "related_ids": [],
+      "symptoms": [
+        "chuck fails to clamp"
+      ],
+      "context_path": [
+        "VERTEX",
+        "chuck fails to clamp"
+      ],
+      "keywords": [
+        "chuck",
+        "fails",
+        "to",
+        "clamp"
+      ],
+      "source_document_id": "vertex_lathe_operator_manual",
+      "machine_context": {
+        "vendor": "VERTEX",
+        "machine": "VX-520",
+        "subsystem": "coolant"
+      },
+      "severity": "high",
+      "confidence": 0.85,
+      "prior_probability": 0.6,
+      "evidence": [
+        {
+          "source_document_id": "vertex_lathe_operator_manual",
+          "page": 12,
+          "section": "Troubleshooting",
+          "text_snippet": "Synthetic evidence snippet for chuck fails to clamp."
+        }
+      ]
+    },
+    {
+      "node_id": "vertex_hydraulic_pressure_low",
+      "title": "Hydraulic pressure low",
+      "description": "Probable cause: hydraulic pressure low.",
+      "node_type": "sub_problem",
+      "is_matchable": true,
+      "depth": 2,
+      "parent_id": "vertex_chuck_fails_to_clamp",
+      "children_ids": [],
+      "solution_ids": [
+        "vertex_verify_clamp_circuit_pressure_setpoint"
+      ],
+      "related_ids": [],
+      "symptoms": [
+        "hydraulic pressure low"
+      ],
+      "context_path": [
+        "VERTEX",
+        "chuck fails to clamp",
+        "hydraulic pressure low"
+      ],
+      "keywords": [
+        "hydraulic",
+        "pressure",
+        "low"
+      ],
+      "source_document_id": "vertex_lathe_operator_manual",
+      "machine_context": {
+        "vendor": "VERTEX",
+        "machine": "VX-520",
+        "subsystem": "coolant"
+      },
+      "severity": "medium",
+      "confidence": 0.8,
+      "prior_probability": 0.5,
+      "evidence": []
+    },
+    {
+      "node_id": "vertex_verify_clamp_circuit_pressure_setpoint",
+      "title": "Verify clamp circuit pressure setpoint",
+      "description": "verify clamp circuit pressure setpoint",
+      "node_type": "solution_leaf",
+      "is_matchable": false,
+      "depth": 3,
+      "parent_id": "vertex_hydraulic_pressure_low",
+      "children_ids": [],
+      "solution_ids": [],
+      "related_ids": [],
+      "symptoms": [],
+      "context_path": [],
+      "keywords": [
+        "verify",
+        "clamp",
+        "circuit",
+        "pressure"
+      ],
+      "source_document_id": "vertex_lathe_operator_manual",
+      "machine_context": {
+        "vendor": "VERTEX",
+        "machine": "VX-520",
+        "subsystem": "coolant"
+      },
+      "severity": "low",
+      "confidence": 0.9,
+      "prior_probability": 0.5,
+      "evidence": []
+    }
+  ]
+}

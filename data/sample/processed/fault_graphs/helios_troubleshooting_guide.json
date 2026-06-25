@@ -1,0 +1,329 @@
+{
+  "nodes": [
+    {
+      "node_id": "helios_root",
+      "title": "HELIOS HX-100",
+      "description": "Top-level system node for the HELIOS HX-100.",
+      "node_type": "root",
+      "is_matchable": false,
+      "depth": 0,
+      "parent_id": null,
+      "children_ids": [
+        "helios_heat_zone_faulted_with_load_error",
+        "helios_dispense_meter_underfill"
+      ],
+      "solution_ids": [],
+      "related_ids": [],
+      "symptoms": [],
+      "context_path": [
+        "HELIOS"
+      ],
+      "keywords": [
+        "helios",
+        "thermal"
+      ],
+      "source_document_id": "helios_troubleshooting_guide",
+      "machine_context": {
+        "vendor": "HELIOS",
+        "machine": "HX-100",
+        "subsystem": "thermal"
+      },
+      "severity": "info",
+      "confidence": 1.0,
+      "prior_probability": 0.5,
+      "evidence": []
+    },
+    {
+      "node_id": "helios_heat_zone_faulted_with_load_error",
+      "title": "Heat zone faulted with load error",
+      "description": "heat zone faulted with LOAD ERROR observed on the HELIOS HX-100.",
+      "node_type": "problem",
+      "is_matchable": true,
+      "depth": 1,
+      "parent_id": "helios_root",
+      "children_ids": [
+        "helios_multibox_cable_fault",
+        "helios_sensor_open_circuit"
+      ],
+      "solution_ids": [],
+      "related_ids": [],
+      "symptoms": [
+        "heat zone faulted with LOAD ERROR"
+      ],
+      "context_path": [
+        "HELIOS",
+        "heat zone faulted with LOAD ERROR"
+      ],
+      "keywords": [
+        "heat",
+        "zone",
+        "faulted",
+        "with",
+        "LOAD",
+        "ERROR"
+      ],
+      "source_document_id": "helios_troubleshooting_guide",
+      "machine_context": {
+        "vendor": "HELIOS",
+        "machine": "HX-100",
+        "subsystem": "thermal"
+      },
+      "severity": "high",
+      "confidence": 0.85,
+      "prior_probability": 0.6,
+      "evidence": [
+        {
+          "source_document_id": "helios_troubleshooting_guide",
+          "page": 12,
+          "section": "Troubleshooting",
+          "text_snippet": "Synthetic evidence snippet for heat zone faulted with LOAD ERROR."
+        }
+      ]
+    },
+    {
+      "node_id": "helios_multibox_cable_fault",
+      "title": "Multibox cable fault",
+      "description": "Probable cause: multibox cable fault.",
+      "node_type": "sub_problem",
+      "is_matchable": true,
+      "depth": 2,
+      "parent_id": "helios_heat_zone_faulted_with_load_error",
+      "children_ids": [],
+      "solution_ids": [
+        "helios_inspect_and_reseat_the_multibox_to_servo_cable"
+      ],
+      "related_ids": [],
+      "symptoms": [
+        "multibox cable fault"
+      ],
+      "context_path": [
+        "HELIOS",
+        "heat zone faulted with LOAD ERROR",
+        "multibox cable fault"
+      ],
+      "keywords": [
+        "multibox",
+        "cable",
+        "fault"
+      ],
+      "source_document_id": "helios_troubleshooting_guide",
+      "machine_context": {
+        "vendor": "HELIOS",
+        "machine": "HX-100",
+        "subsystem": "thermal"
+      },
+      "severity": "medium",
+      "confidence": 0.8,
+      "prior_probability": 0.5,
+      "evidence": []
+    },
+    {
+      "node_id": "helios_inspect_and_reseat_the_multibox_to_servo_cable",
+      "title": "Inspect and reseat the multibox-to-servo cable",
+      "description": "inspect and reseat the multibox-to-servo cable",
+      "node_type": "solution_leaf",
+      "is_matchable": false,
+      "depth": 3,
+      "parent_id": "helios_multibox_cable_fault",
+      "children_ids": [],
+      "solution_ids": [],
+      "related_ids": [],
+      "symptoms": [],
+      "context_path": [],
+      "keywords": [
+        "inspect",
+        "and",
+        "reseat",
+        "the"
+      ],
+      "source_document_id": "helios_troubleshooting_guide",
+      "machine_context": {
+        "vendor": "HELIOS",
+        "machine": "HX-100",
+        "subsystem": "thermal"
+      },
+      "severity": "low",
+      "confidence": 0.9,
+      "prior_probability": 0.5,
+      "evidence": []
+    },
+    {
+      "node_id": "helios_sensor_open_circuit",
+      "title": "Sensor open circuit",
+      "description": "Probable cause: sensor open circuit.",
+      "node_type": "sub_problem",
+      "is_matchable": true,
+      "depth": 2,
+      "parent_id": "helios_heat_zone_faulted_with_load_error",
+      "children_ids": [],
+      "solution_ids": [
+        "helios_replace_the_heat_zone_temperature_sensor"
+      ],
+      "related_ids": [],
+      "symptoms": [
+        "sensor open circuit"
+      ],
+      "context_path": [
+        "HELIOS",
+        "heat zone faulted with LOAD ERROR",
+        "sensor open circuit"
+      ],
+      "keywords": [
+        "sensor",
+        "open",
+        "circuit"
+      ],
+      "source_document_id": "helios_troubleshooting_guide",
+      "machine_context": {
+        "vendor": "HELIOS",
+        "machine": "HX-100",
+        "subsystem": "thermal"
+      },
+      "severity": "medium",
+      "confidence": 0.8,
+      "prior_probability": 0.5,
+      "evidence": []
+    },
+    {
+      "node_id": "helios_replace_the_heat_zone_temperature_sensor",
+      "title": "Replace the heat-zone temperature sensor",
+      "description": "replace the heat-zone temperature sensor",
+      "node_type": "solution_leaf",
+      "is_matchable": false,
+      "depth": 3,
+      "parent_id": "helios_sensor_open_circuit",
+      "children_ids": [],
+      "solution_ids": [],
+      "related_ids": [],
+      "symptoms": [],
+      "context_path": [],
+      "keywords": [
+        "replace",
+        "the",
+        "heat-zone",
+        "temperature"
+      ],
+      "source_document_id": "helios_troubleshooting_guide",
+      "machine_context": {
+        "vendor": "HELIOS",
+        "machine": "HX-100",
+        "subsystem": "thermal"
+      },
+      "severity": "low",
+      "confidence": 0.9,
+      "prior_probability": 0.5,
+      "evidence": []
+    },
+    {
+      "node_id": "helios_dispense_meter_underfill",
+      "title": "Dispense meter underfill",
+      "description": "dispense meter underfill observed on the HELIOS HX-100.",
+      "node_type": "problem",
+      "is_matchable": true,
+      "depth": 1,
+      "parent_id": "helios_root",
+      "children_ids": [
+        "helios_purge_system_air_lock"
+      ],
+      "solution_ids": [],
+      "related_ids": [],
+      "symptoms": [
+        "dispense meter underfill"
+      ],
+      "context_path": [
+        "HELIOS",
+        "dispense meter underfill"
+      ],
+      "keywords": [
+        "dispense",
+        "meter",
+        "underfill"
+      ],
+      "source_document_id": "helios_troubleshooting_guide",
+      "machine_context": {
+        "vendor": "HELIOS",
+        "machine": "HX-100",
+        "subsystem": "thermal"
+      },
+      "severity": "high",
+      "confidence": 0.85,
+      "prior_probability": 0.6,
+      "evidence": [
+        {
+          "source_document_id": "helios_troubleshooting_guide",
+          "page": 12,
+          "section": "Troubleshooting",
+          "text_snippet": "Synthetic evidence snippet for dispense meter underfill."
+        }
+      ]
+    },
+    {
+      "node_id": "helios_purge_system_air_lock",
+      "title": "Purge system air lock",
+      "description": "Probable cause: purge system air lock.",
+      "node_type": "sub_problem",
+      "is_matchable": true,
+      "depth": 2,
+      "parent_id": "helios_dispense_meter_underfill",
+      "children_ids": [],
+      "solution_ids": [
+        "helios_run_the_purge_cycle_until_air_is_cleared"
+      ],
+      "related_ids": [],
+      "symptoms": [
+        "purge system air lock"
+      ],
+      "context_path": [
+        "HELIOS",
+        "dispense meter underfill",
+        "purge system air lock"
+      ],
+      "keywords": [
+        "purge",
+        "system",
+        "air",
+        "lock"
+      ],
+      "source_document_id": "helios_troubleshooting_guide",
+      "machine_context": {
+        "vendor": "HELIOS",
+        "machine": "HX-100",
+        "subsystem": "thermal"
+      },
+      "severity": "medium",
+      "confidence": 0.8,
+      "prior_probability": 0.5,
+      "evidence": []
+    },
+    {
+      "node_id": "helios_run_the_purge_cycle_until_air_is_cleared",
+      "title": "Run the purge cycle until air is cleared",
+      "description": "run the purge cycle until air is cleared",
+      "node_type": "solution_leaf",
+      "is_matchable": false,
+      "depth": 3,
+      "parent_id": "helios_purge_system_air_lock",
+      "children_ids": [],
+      "solution_ids": [],
+      "related_ids": [],
+      "symptoms": [],
+      "context_path": [],
+      "keywords": [
+        "run",
+        "the",
+        "purge",
+        "cycle"
+      ],
+      "source_document_id": "helios_troubleshooting_guide",
+      "machine_context": {
+        "vendor": "HELIOS",
+        "machine": "HX-100",
+        "subsystem": "thermal"
+      },
+      "severity": "low",
+      "confidence": 0.9,
+      "prior_probability": 0.5,
+      "evidence": []
+    }
+  ]
+}

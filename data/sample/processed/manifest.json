@@ -1,0 +1,41 @@
+{
+  "n_documents": 5,
+  "total_pages": 525,
+  "documents": [
+    {
+      "clean_id": "axiom_ar500_operator_manual",
+      "vendor": "AXIOM",
+      "machine": "AR-500/20",
+      "doc_type": "operator_manual",
+      "pages": 160
+    },
+    {
+      "clean_id": "nova_mill_user_manual",
+      "vendor": "NOVA",
+      "machine": "Mill-200",
+      "doc_type": "user_manual",
+      "pages": 120
+    },
+    {
+      "clean_id": "helios_troubleshooting_guide",
+      "vendor": "HELIOS",
+      "machine": "HX-100",
+      "doc_type": "troubleshooting",
+      "pages": 95
+    },
+    {
+      "clean_id": "vertex_lathe_operator_manual",
+      "vendor": "VERTEX",
+      "machine": "VX-520",
+      "doc_type": "operator_manual",
+      "pages": 80
+    },
+    {
+      "clean_id": "orion_press_operator_manual",
+      "vendor": "ORION",
+      "machine": "OR-1016",
+      "doc_type": "operator_manual",
+      "pages": 70
+    }
+  ]
+}

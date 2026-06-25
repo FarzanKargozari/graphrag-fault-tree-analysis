@@ -1,0 +1,9 @@
+{
+  "_comment": "Regex fragments for known watermark/stamp text to strip during OCR. These ship as INVENTED EXAMPLES — replace with the watermark strings found in your own corpus. Patterns are compiled case-insensitively and OR-joined. Override the file path with the WATERMARK_PATTERNS env var.",
+  "patterns": [
+    "\\bACME\\s+TRAINING\\s+SYSTEMS\\s+INC\\b",
+    "\\bCME\\s+TRAINING\\s+SYSTEMS\\s+INC\\b",
+    "\\bZEPHYRMARKM?\\b",
+    "©\\s*EXAMPLE\\s+CORPORATION,?\\s*\\d{4}"
+  ]
+}
