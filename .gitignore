@@ -10,6 +10,7 @@
 data/*
 !data/sample/
 *.pdf
+!data/sample/manuals/*.pdf
 *.pptx
 notifier_auth.json
 
@@ -40,7 +41,6 @@ build/
 .DS_Store
 .vscode/
 .idea/
-.claude/
 
 # ── Eval artifacts (regenerated). Keep only the synthetic gold set. ───────────
 eval/*_results.json

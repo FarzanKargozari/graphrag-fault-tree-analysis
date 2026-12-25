@@ -29,5 +29,4 @@ ocr_report.html
 progress_report.html
 tmp
 *.log
-.claude
 docker-compose.yaml

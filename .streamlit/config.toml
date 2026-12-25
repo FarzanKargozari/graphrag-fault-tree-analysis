@@ -1,0 +1,18 @@
+# The look of the manual assistant: white and light grey with one blue-green, the colour of the fault trees in treeview.py.
+[client]
+showSidebarNavigation = false
+
+[theme]
+base = "light"
+primaryColor = "#0f6b74"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f1f5f9"
+textColor = "#0f172a"
+borderColor = "#e2e8f0"
+linkColor = "#0f6b74"
+baseRadius = "0.75rem"
+showWidgetBorder = true
+
+[theme.sidebar]
+backgroundColor = "#f8fafc"
+secondaryBackgroundColor = "#ffffff"

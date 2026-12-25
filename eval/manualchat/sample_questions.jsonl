@@ -1,0 +1,16 @@
+{"kind": "text", "document": "NOVA Mill 200 User Manual", "question": "What must I check before I start the spindle by hand?", "pages": [4], "facts": ["closed"]}
+{"kind": "text", "document": "NOVA Mill 200 User Manual", "question": "How long should I warm up the spindle?", "pages": [4], "facts": ["15"]}
+{"kind": "text", "document": "NOVA Mill 200 User Manual", "question": "What air pressure does the machine need?", "pages": [3], "facts": ["0.6"]}
+{"kind": "text", "document": "NOVA Mill 200 User Manual", "question": "What is the torque for the tool changer arm bolts?", "pages": [3], "facts": ["22"]}
+{"kind": "text", "document": "NOVA Mill 200 User Manual", "question": "How often do I change the coolant?", "pages": [5], "facts": ["three months"]}
+{"kind": "text", "document": "NOVA Mill 200 User Manual", "question": "Can I clean the tool changer with compressed air?", "pages": [2], "facts": ["brush"]}
+{"kind": "text", "document": "HELIOS Pump 40 Service Guide", "question": "How do I replace the shaft seal of the pump?", "pages": [2], "facts": ["drain"]}
+{"kind": "text", "document": "HELIOS Pump 40 Service Guide", "question": "How often do I grease the motor bearing?", "pages": [2], "facts": ["six months"]}
+{"kind": "figure", "document": "NOVA Mill 200 User Manual", "question": "Show me the tool changer", "pages": [6], "facts": []}
+{"kind": "figure", "document": "NOVA Mill 200 User Manual", "question": "Show me the coolant system", "pages": [5], "facts": []}
+{"kind": "figure", "document": "HELIOS Pump 40 Service Guide", "question": "Show me the parts of the pump", "pages": [1], "facts": []}
+{"kind": "fault", "document": "NOVA Mill 200 User Manual", "question": "The tool changer stops halfway", "pages": [7], "facts": []}
+{"kind": "fault", "document": "NOVA Mill 200 User Manual", "question": "There is no coolant at the nozzles", "pages": [7], "facts": []}
+{"kind": "fault", "document": "HELIOS Pump 40 Service Guide", "question": "The pump is leaking at the shaft", "pages": [3], "facts": []}
+{"kind": "none", "document": "", "question": "How do I connect the machine to Wi-Fi?", "pages": [], "facts": []}
+{"kind": "none", "document": "", "question": "What does the machine cost?", "pages": [], "facts": []}
