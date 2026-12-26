@@ -19,6 +19,15 @@ When a machine stops, the answer is usually somewhere in its manual. But a manua
 
 Maintenance Copilot started from an earlier team project that answered questions about such manuals with paid online models. The question behind this version was: **can free models on an ordinary laptop do the same job, and show where each answer comes from?**
 
+## What it is good for
+
+Picture a technician in front of a machine that has stopped, with a manual of hundreds of pages.
+
+- **Less searching.** They ask in their own words and get the answer with its page, its figure and the safety warning.
+- **Step-by-step fault finding.** For a fault, they go through the causes in the manual one by one until the problem is solved.
+- **Answers that can be checked.** The source page is one click away, and the app says so when the manuals do not hold the answer.
+- **Private and free to run.** The manuals and the questions stay on the computer, and there is no API bill. This suits a plant that does not want its documents to leave the building.
+
 ## What it does
 
 | You send | You get |
