@@ -8,6 +8,17 @@
 
 <sub>Click for the full video (68 seconds, 1080p). It uses the sample manuals of this repository, for machines that do not exist. The answers come from qwen2.5 3B on a Mac with 8 GB of memory. The waiting time is cut.</sub>
 
+## The problem
+
+When a machine stops, the answer is usually somewhere in its manual. But a manual can have hundreds of pages, and finding the right one takes time:
+
+- People describe what they see ("the product gets crushed"). The manual uses its own name for the fault ("Product Crashes").
+- The answer is often in a drawing, a table or a scanned page, where a normal text search does not look.
+- A general chatbot can answer without the manual, and it can make up a value or a step. On a machine, that is dangerous.
+- Manuals are often confidential or under copyright, so sending them to an online service may not be allowed.
+
+Maintenance Copilot started from an earlier team project that answered questions about such manuals with paid online models. The question behind this version was: **can free models on an ordinary laptop do the same job, and show where each answer comes from?**
+
 ## What it does
 
 | You send | You get |
@@ -64,10 +75,16 @@ flowchart LR
     TREES -.-> TREE
 ```
 
-- **The language model does not write fault trees.** They come from the tables of the manual, and each cause and step keeps its page number.
-- **A guard checks the answers.** A small language-inference model (nli-deberta-v3-xsmall) compares each sentence with its page. A sentence that the page does not back gets a mark or is left out.
-- **Safety notes use the words of the manual.** DANGER is red, WARNING is orange and CAUTION is yellow, as in the ANSI signal words.
-- **No rules for one manual.** The code holds no titles, page numbers or fault codes of the manuals that it was tested on.
+### Why it is built this way
+
+| Problem | What the program does |
+|---|---|
+| A small model invents causes and steps | It does not write the fault trees. They come from the tables of the manual, and each cause and step keeps its page number |
+| A small model adds things that the page does not say | A guard (nli-deberta-v3-xsmall) compares each sentence with its page, and marks it or leaves it out |
+| People use other words than the manual | Search by words and by meaning, then a reranker reads the best pages again |
+| The answer is in a picture or a scan | Figures are found by their caption and page, Tesseract reads the words in pictures, and a photo is matched with the figures |
+| A safety warning gets lost in a summary | Warnings are copied from the page in the words of the manual, and stand above the answer: DANGER in red, WARNING in orange, CAUTION in yellow |
+| Rules made for one manual fail on the next | The code holds no titles, page numbers or fault codes of the manuals that it was tested on |
 
 ## Results
 
