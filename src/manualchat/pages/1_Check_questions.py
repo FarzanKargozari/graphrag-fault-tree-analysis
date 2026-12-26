@@ -30,7 +30,7 @@ def save(item, verdict):
 st.set_page_config(page_title="Check the questions", page_icon="✅", layout="wide")
 library = load(str(INDEX), (INDEX / "library.json").stat().st_mtime)
 review = json.loads(SAVED.read_text()) if SAVED.exists() else {}
-items = [json.loads(line) for file in sorted(Path("eval/manualchat").glob("*.jsonl"))
+items = [json.loads(line) for file in sorted(Path("eval").glob("*.jsonl"))
          for line in file.read_text().splitlines() if line.strip()]
 items = [i for i in items if i["kind"] != "none"]
 left = [i for i in items if i["question"] not in review]

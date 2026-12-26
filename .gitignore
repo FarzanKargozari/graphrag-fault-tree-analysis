@@ -1,49 +1,16 @@
-# ── Secrets ───────────────────────────────────────────────────────────────────
-.env
-.env.local
-.credentials.json
-.git-credentials
-
-# ── Copyrighted source material & all derivatives — NEVER COMMIT ──────────────
-# Real manuals + everything extracted from them. Only data/sample/ (synthetic)
-# is tracked; the demo populates data/processed/ from it at runtime.
+# Your manuals and everything read from them stay on your computer. Only the sample manuals are shared.
 data/*
 !data/sample/
 *.pdf
 !data/sample/manuals/*.pdf
-*.pptx
-notifier_auth.json
 
-# ── Runtime / scratch ─────────────────────────────────────────────────────────
-tmp/
-volumes/
+.env
 *.log
-
-# ── Python ────────────────────────────────────────────────────────────────────
 __pycache__/
 *.py[cod]
-*.egg-info/
 .venv/
-.ipynb_checkpoints/
-
-# ── Frontend ──────────────────────────────────────────────────────────────────
-frontend/node_modules/
-frontend/dist/
-*.tsbuildinfo
-
-# ── Build / tooling ───────────────────────────────────────────────────────────
-dist/
-build/
 .pytest_cache/
-.ruff_cache/
-
-# ── OS / IDE ──────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
 .DS_Store
 .vscode/
 .idea/
-
-# ── Eval artifacts (regenerated). Keep only the synthetic gold set. ───────────
-eval/*_results.json
-eval/ragas_scores.json
-eval/synthetic_qa.jsonl
-eval/gold_queries_candidates*.jsonl

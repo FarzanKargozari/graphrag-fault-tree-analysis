@@ -1,0 +1,8 @@
+# Everything the manual assistant needs. Tesseract and Ollama are separate programs,.
+fastembed>=0.10
+numpy>=1.26
+opencv-python-headless>=4.8
+pillow>=10.3
+pymupdf>=1.24
+streamlit>=1.57
+pytest>=8.0

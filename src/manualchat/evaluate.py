@@ -1,4 +1,4 @@
-"""Measure the assistant on questions with known pages: python -m manualchat.evaluate eval/manualchat/sample_questions.jsonl"""
+"""Measure the assistant on questions with known pages: python -m manualchat.evaluate eval/sample_questions.jsonl"""
 import argparse
 import json
 import re
