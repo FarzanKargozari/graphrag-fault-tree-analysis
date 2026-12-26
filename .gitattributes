@@ -1,1 +1,2 @@
-*.ipynb diff=ipynb
+*.ipynb diff=ipynb linguist-documentation
+*.command text eol=lf
